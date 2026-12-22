@@ -15,4 +15,4 @@
   `C++` · `C#` · `TypeScript` · `Swift`
 
   **/ elsewhere**  
-  [website](https://champp2.cn) · [email](mailto:1handsome3206@gmail.com) · [qq](mailto:2681158691@qq.com)
+  [website](https://champp2.com) · [email](mailto:1handsome3206@gmail.com) · [qq](mailto:2681158691@qq.com)
