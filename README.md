@@ -1,7 +1,18 @@
+<div align="center">
 
-1handsome3206@gmail.com || 2681158691@qq.com
+  # champ
 
-<!---
-CHampppppppp/CHampppppppp is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+  `low profile / high curiosity`
+
+  games, tools, and experiments.  
+  building at my own pace.
+
+  </div>
+
+  ---
+
+  **/ in the mix**  
+  `C++` · `C#` · `TypeScript` · `Swift`
+
+  **/ elsewhere**  
+  [website](https://champp2.cn) · [email](mailto:1handsome3206@gmail.com) · [qq](mailto:2681158691@qq.com)
