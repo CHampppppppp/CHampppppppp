@@ -1,6 +1,6 @@
 <div align="center">
 
-  # champ
+  # [champ](https://champp2.com)
 
   `low profile / high curiosity`
 
@@ -8,11 +8,3 @@
   building at my own pace.
 
   </div>
-
-  ---
-
-  **/ in the mix**  
-  `C++` · `C#` · `TypeScript` · `Swift`
-
-  **/ elsewhere**  
-  [website](https://champp2.com) · [email](mailto:1handsome3206@gmail.com) · [qq](mailto:2681158691@qq.com)
